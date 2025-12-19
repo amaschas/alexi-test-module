@@ -2,7 +2,7 @@
   "$schema": "https://dl.viam.dev/module.schema.json",
   "module_id": "5279410b-44b4-444e-9b4a-858c2c187c5e:alexi-test-module",
   "visibility": "private",
-  "url": "https://github.com/fake/url",
+  "url": "https://github.com/amaschas/alexi-test-module",
   "description": "Modular arm component: alexi-test-model",
   "applications": null,
   "markdown_link": "README.md",
