@@ -1,0 +1,13 @@
+{
+  "module_name": "alexi-test-module",
+  "namespace": "alexinamespace",
+  "language": "python",
+  "resource_type": "component",
+  "resource_subtype": "arm",
+  "model_name": "alexi-test-model",
+  "enable_cloud_build": true,
+  "initialize_git": false,
+  "generator_version": "0.1.0",
+  "generated_on": "2025-12-15T20:19:27.689587Z",
+  "module_readme_link": "README.md"
+}
