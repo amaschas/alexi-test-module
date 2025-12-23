@@ -2,12 +2,14 @@
 cd `dirname $0`
 
 # 5 minute delay with messages every minute
-echo "Starting 5 minute delay..."
-for i in {1..5}; do
-    echo "Minute $i of 5 elapsed..."
-    sleep 60
-done
-echo "5 minute delay complete!"
+# echo "Starting 5 minute delay..."
+# i=1
+# while [ $i -le 5 ]; do
+#     echo "Minute $i of 5 elapsed..."
+#     sleep 60
+#     i=$((i + 1))
+# done
+# echo "5 minute delay complete!"
 
 # Create a virtual environment to run our code
 VENV_NAME="venv"
